@@ -53,7 +53,7 @@ repos:
   # Default `types: [markdown]` rather than a `files: ^docs/` scope, so root-level
   # README.md and AGENTS.md are linted too.
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: "v0.23.1"
+    rev: "v0.25.0"
     hooks:
       - id: markdownlint-cli2
         args: ["--config", ".markdownlint.json"]
