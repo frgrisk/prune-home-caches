@@ -45,7 +45,7 @@ repos:
   # Gated at `warning`; the tree is clean there. Five notes below it are accepted
   # (SC2009 on the `ps | grep`, SC2015 in the harness), so `info` would fail.
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
         args: ["--severity=warning"]
